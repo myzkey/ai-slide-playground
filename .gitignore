@@ -1,0 +1,15 @@
+# dependencies
+node_modules/
+
+# build outputs
+dist/
+
+# generated slide artifacts
+apps/slide-generator/output/
+
+# logs
+*.log
+pnpm-debug.log*
+
+# OS files
+.DS_Store

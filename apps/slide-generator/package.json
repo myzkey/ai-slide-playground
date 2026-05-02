@@ -1,0 +1,27 @@
+{
+  "name": "slide-generator",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx src/server.ts",
+    "build": "tsc -p tsconfig.json",
+    "generate": "pnpm run build && node dist/main.js generate",
+    "generate:html": "pnpm run build && node dist/main.js generate:html",
+    "generate:pdf": "pnpm run build && node dist/main.js generate:pdf",
+    "generate:pptx": "pnpm run build && node dist/main.js generate:pptx"
+  },
+  "dependencies": {
+    "@hono/node-server": "^1.14.0",
+    "hono": "^4.8.2",
+    "pptxgenjs": "^4.0.1",
+    "puppeteer": "^24.9.0",
+    "reveal.js": "^5.2.1",
+    "zod": "^3.24.4"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.17",
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.3"
+  }
+}
